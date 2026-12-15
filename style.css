@@ -1,0 +1,120 @@
+/* Overall website appearance */
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    background-color: #f4f4f9;
+    color: #333333;
+    margin: 20px;
+}
+
+/* Page headings */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    text-align: center;
+    color: #333333;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #333333;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: lightblue;
+}
+
+/* Container for all projects */
+.my-work {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Individual project cards */
+.work-card {
+    background-color: white;
+    width: 600px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* p5.js embedded artwork */
+.work-card iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Strudel screenshot and R graphs */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Strudel audio player */
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Expandable graph sections */
+details {
+    background-color: #f4f4f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+summary:hover {
+    color: #345ca8;
+}
+
+details img {
+    margin-top: 15px;
+}
+
+/* Regular hyperlinks */
+a {
+    color: #345ca8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Project link buttons */
+.work-card a {
+    display: inline-block;
+    background-color: #345ca8;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.work-card a:hover {
+    background-color: #234578;
+}
